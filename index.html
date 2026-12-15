@@ -1,92 +1,44 @@
 <!doctype html>
 <html lang="es-MX">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TRAMA — Explora la experiencia</title>
-  <meta name="description" content="Explora TRAMA: una demostración interactiva con un cuestionario completamente ficticio. Sin registro, sin datos de salud y sin envío de respuestas.">
-  <meta name="theme-color" content="#092f2b">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'">
-  <meta property="og:title" content="TRAMA — Explora la experiencia">
-  <meta property="og:description" content="Una plataforma de demostración. Un recorrido ficticio para conocer la experiencia, a tu ritmo.">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_MX">
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
-  <script src="./app.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRAMA — Plataforma de entrevistas</title>
+<meta name="description" content="Una plataforma de demostración para entrevistas telefónicas: directorio ficticio, 90 preguntas en 9 módulos y seguimiento local del avance.">
+<meta name="theme-color" content="#103d3a">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'">
+<meta property="og:title" content="TRAMA — Plataforma de entrevistas">
+<meta property="og:description" content="Un espacio conectado para organizar, entrevistar y dar seguimiento. Demostración con datos completamente ficticios.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script src="./questions.js" defer></script>
+<script src="./app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<header class="header">
-  <a href="#inicio" class="brand" aria-label="TRAMA, inicio"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 2v28M16 2v28M24 2v28M2 8h28M2 16h28M2 24h28"/></svg><span>trama<span class="brand-period">.</span></span></a>
-  <button class="menu-button" aria-expanded="false" aria-controls="navigation">Menú <span aria-hidden="true">＋</span></button>
-  <nav id="navigation" aria-label="Navegación principal"><a href="#experiencia">La experiencia</a><a href="#cuestionario">Cuestionario ficticio</a><a href="#preguntas">Preguntas</a><a class="nav-cta" href="#cuestionario">Probar la demo</a></nav>
-</header>
-<main id="contenido">
-<section class="hero" id="inicio" aria-labelledby="hero-title">
-  <div class="hero-copy">
-    <span class="badge badge-light">PLATAFORMA DE DEMOSTRACIÓN</span>
-    <p class="eyebrow">CANNABIS, SALUD Y VIDA COTIDIANA</p>
-    <h1 id="hero-title">Una experiencia<br>clara.<br><em>A tu ritmo.</em></h1>
-    <p class="hero-intro">Conoce cómo se siente recorrer TRAMA. Explora las instrucciones, prueba preguntas inventadas y revisa tus elecciones antes de terminar.</p>
-    <a href="#cuestionario" class="button button-lime">Explorar el cuestionario ficticio</a>
-    <p class="hero-foot">Sin registro. Sin datos de salud. Sin envío de respuestas.</p>
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#inicio" aria-label="TRAMA, inicio"><span class="brand-mark" aria-hidden="true">✳</span>trama<span class="brand-dot">.</span></a>
+  <div class="workspace-label">WORKSPACE CLÍNICO <span>DEMO</span></div>
+  <nav aria-label="Navegación principal">
+    <a href="#inicio" data-nav="inicio"><span data-icon="home"></span>Inicio</a>
+    <a href="#participantes" data-nav="participantes"><span data-icon="users"></span>Participantes<span class="nav-count">12</span></a>
+    <a href="#cuestionario" data-nav="cuestionario"><span data-icon="layers"></span>Cuestionario<span class="nav-count">90</span></a>
+    <a href="#actividad" data-nav="actividad"><span data-icon="clock"></span>Actividad</a>
+  </nav>
+  <div class="sidebar-bottom">
+    <div class="demo-note"><span data-icon="medical"></span><strong>Un espacio para ensayar</strong><p>Casos inventados. Sin llamadas reales ni información de pacientes.</p><button class="text-button" data-action="about">Sobre esta demo</button></div>
+    <button class="operator" data-action="about"><span class="avatar">OP</span><span><strong>Operador de prueba</strong><small>Entrevista telefónica</small></span><span data-icon="settings"></span></button>
   </div>
-  <div class="hero-art">
-    <img src="./assets/trama-botanical.webp" alt="" width="1122" height="1402" fetchpriority="high">
-    <div class="art-caption">TRAMA / ESPACIO DE EXPLORACIÓN</div>
-    <div class="art-bottom"><p>Entender el recorrido.<br>Tener espacio para decidir.</p><span aria-hidden="true">＋</span></div>
-  </div>
-</section>
-<div class="status-strip"><span class="badge">TODO ES UNA SIMULACIÓN</span><p>Esta demo no inscribe a personas ni constituye participación en una investigación.</p></div>
-<section class="section" id="experiencia" aria-labelledby="experience-title">
-  <p class="eyebrow section-eyebrow">LA EXPERIENCIA</p>
-  <div class="split-heading"><h2 id="experience-title">Primero explora.<br><span class="muted">Después, prueba.</span></h2><p class="lead">Un espacio para conocer la interfaz con tranquilidad. Todas las preguntas y opciones de este recorrido fueron inventadas para la demostración.</p></div>
-  <div class="experience-grid">
-    <article><span class="feature-icon" aria-hidden="true">≡</span><h3>Una pregunta a la vez</h3><p>Lee las instrucciones y elige entre opciones de ejemplo. El recorrido se adapta a algunas de tus elecciones.</p></article>
-    <article><span class="feature-icon" aria-hidden="true">Ⅱ</span><h3>Tú marcas el ritmo</h3><p>Puedes retroceder, omitir cualquier pregunta o pausar mientras mantienes abierta esta página.</p></article>
-    <article><span class="feature-icon" aria-hidden="true">✓</span><h3>Revisa antes de terminar</h3><p>Consulta el resumen, cambia una elección y completa la simulación. No se genera un resultado clínico.</p></article>
-  </div>
-</section>
-<section class="survey-section section" id="cuestionario" aria-labelledby="survey-title">
-  <div class="survey-heading"><div><p class="eyebrow section-eyebrow">PRUÉBALO AQUÍ</p><h2 id="survey-title">Tu espacio imaginario.</h2></div><span class="badge">CUESTIONARIO 100% FICTICIO</span></div>
-  <p class="survey-description">Imagina a un personaje que visita un espacio cultural. Elige opciones inventadas para construir su recorrido. No respondas sobre tu salud ni sobre tu vida personal.</p>
-  <div class="survey-shell">
-    <aside class="survey-sidebar" aria-label="Información de la demostración">
-      <span class="sidebar-wordmark">trama.</span><p class="sidebar-title">Un recorrido<br>para explorar.</p>
-      <ol class="phase-list" aria-label="Etapas de la demostración"><li data-phase="welcome" aria-current="step">Antes de empezar</li><li data-phase="question">Explora las preguntas</li><li data-phase="review">Revisa tus elecciones</li><li data-phase="done">Finaliza la demo</li></ol>
-      <div class="sidebar-note"><strong>Sólo en esta página</strong><p>Las elecciones se mantienen temporalmente en memoria. Si recargas, cierras o reinicias la demo, se borran.</p></div>
-    </aside>
-    <div class="survey-main">
-      <div class="survey-topline"><span>ENTORNO DE PRUEBA</span><span id="demo-status">Sin comenzar</span></div>
-      <div id="demo-root">
-        <h3>Una visita que sólo existe en tu imaginación.</h3>
-        <p>Activa JavaScript para probar este cuestionario ficticio. La demostración no registra participantes ni envía respuestas.</p>
-      </div>
-      <p class="survey-bottomline">Contenido inventado · No es una evaluación ni una inscripción.</p>
-    </div>
-  </div>
-  <div id="demo-announcement" class="sr-only" role="status" aria-live="polite"></div>
-</section>
-<section class="section clarity" id="transparencia" aria-labelledby="clarity-title">
-  <div><p class="eyebrow">SIN CONFUSIONES</p><h2 id="clarity-title">Una demo para probar.<br><em>Nada que enviar.</em></h2></div>
-  <div class="clarity-points"><article><h3>Preguntas inventadas</h3><p>El escenario, las opciones y el recorrido son ficticios. No representan un instrumento validado ni una evaluación de salud.</p></article><article><h3>Sin identidad personal</h3><p>No hay cuenta, nombres, correo, teléfono, archivos adjuntos ni campos de texto libre.</p></article><article><h3>Sin registro de respuestas</h3><p>Las elecciones no se envían a un servidor ni se guardan en el navegador. El alojamiento puede procesar datos técnicos de conexión al servir la web.</p></article></div>
-</section>
-<section class="section faq" id="preguntas" aria-labelledby="faq-title">
-  <div><p class="eyebrow section-eyebrow">PREGUNTAS FRECUENTES</p><h2 id="faq-title">Lo que conviene<br>saber.</h2></div>
-  <div class="questions">
-    <details><summary>¿Estoy participando en una investigación?<span aria-hidden="true">＋</span></summary><p>No. Esta página es una demostración de interfaz. Comenzar o finalizar el recorrido no constituye inscripción, consentimiento ni participación en un estudio.</p></details>
-    <details><summary>¿Debo responder con información real?<span aria-hidden="true">＋</span></summary><p>No. Elige opciones para el personaje imaginario. No se solicita información personal, clínica o sobre consumo de sustancias.</p></details>
-    <details><summary>¿Puedo omitir preguntas o cambiar mis elecciones?<span aria-hidden="true">＋</span></summary><p>Sí. Puedes omitir cualquiera, volver a la anterior o editarla en el resumen. Una respuesta omitida aparece como «Sin responder»; no se convierte en una respuesta negativa.</p></details>
-    <details><summary>¿Por qué puede cambiar el número de preguntas?<span aria-hidden="true">＋</span></summary><p>La demo muestra una pregunta adicional si eliges que el personaje visite el lugar con compañía. Al cambiar esa elección, la pregunta adicional y su respuesta dejan de formar parte del recorrido.</p></details>
-    <details><summary>¿Qué sucede si pauso o cierro la página?<span aria-hidden="true">＋</span></summary><p>Puedes pausar y continuar mientras la página permanezca abierta y cargada. Al recargar, cerrar o reiniciar, se pierden las elecciones. No existe guardado permanente ni sincronización.</p></details>
-    <details><summary>¿Qué ocurre al finalizar?<span aria-hidden="true">＋</span></summary><p>Verás una confirmación de que completaste la demostración. No se envían respuestas, no se crea un expediente y no se calcula una puntuación clínica.</p></details>
-    <details><summary>¿Qué información procesa el alojamiento?<span aria-hidden="true">＋</span></summary><p>GitHub Pages puede procesar datos técnicos como la dirección IP para entregar y proteger el sitio. Las elecciones del cuestionario no salen de esta página. Consulta la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">política de privacidad de GitHub (otra pestaña)</a>.</p></details>
-  </div>
-</section>
-</main>
-<footer><a href="#inicio" class="brand" aria-label="TRAMA, inicio">trama.</a><p>Cannabis, salud y vida cotidiana.<br>Demostración interactiva con contenido ficticio.</p><div><a href="#cuestionario">Probar la demo</a><a href="#transparencia">Sobre esta simulación</a><small>Demo actualizada el 14 de diciembre de 2026</small></div></footer>
-<dialog id="reset-dialog" aria-labelledby="reset-title" aria-describedby="reset-description"><h2 id="reset-title">¿Reiniciar la demostración?</h2><p id="reset-description">Se borrarán las elecciones de esta prueba y volverás al inicio. No se ha enviado ninguna respuesta.</p><div class="dialog-actions"><button id="cancel-reset" class="button button-outline" type="button">Seguir explorando</button><button id="confirm-reset" class="button button-dark" type="button">Borrar y reiniciar</button></div></dialog>
+</aside>
+<div class="app-frame">
+  <header class="topbar"><div class="topbar-left"><button class="icon-button mobile-menu" id="menu-toggle" aria-label="Abrir navegación" aria-expanded="false" aria-controls="sidebar"><span data-icon="menu"></span></button><span class="breadcrumb">Workspace <span>/</span> <strong id="page-label">Inicio</strong></span></div><div class="topbar-actions"><span class="environment"><span></span>Entorno de demostración</span><button class="icon-button" data-action="about" aria-label="Ayuda sobre la plataforma"><span data-icon="help"></span></button><span class="avatar avatar-small" aria-label="Operador de prueba">OP</span></div></header>
+  <div class="simulation-bar"><span data-icon="shield"></span><p><strong>Todo es ficticio.</strong> El avance se guarda sólo en este navegador. No captures datos reales.</p><span id="save-indicator" role="status">Guardado local</span></div>
+  <div id="storage-warning" class="storage-warning" role="alert" hidden></div>
+  <main id="contenido" tabindex="-1"><noscript><div class="panel"><h1>TRAMA necesita JavaScript</h1><p>Actívalo para explorar el directorio simulado y el cuestionario de 90 preguntas.</p></div></noscript></main>
+  <footer class="footer"><span>TRAMA <span class="footer-dot">·</span> Plataforma de entrevistas</span><span>Demo v3.0 <span class="footer-dot">·</span> Datos sintéticos · Sin interpretación clínica</span></footer>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
 </body>
 </html>
