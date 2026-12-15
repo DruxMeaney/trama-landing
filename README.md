@@ -1,7 +1,11 @@
-# TRAMA — Cannabis, salud y vida cotidiana
+# TRAMA — Demostración interactiva
 
-[**Abrir la página de TRAMA**](https://druxmeaney.github.io/trama-landing/)
+[**Abrir la landing**](https://druxmeaney.github.io/trama-landing/)
 
-Landing informativa de un estudio observacional transversal en preparación en México. Las inscripciones no están abiertas.
+[**Probar el cuestionario ficticio**](https://druxmeaney.github.io/trama-landing/#cuestionario)
 
-Este repositorio contiene únicamente los archivos públicos del sitio. GitHub Pages los publica desde la raíz de la rama `main`. No contiene datos de participantes, documentos del estudio ni notas internas.
+Una experiencia demostrativa con preguntas inventadas sobre un espacio cultural imaginario. Permite avanzar, omitir, pausar, revisar, editar y reiniciar.
+
+No es una inscripción ni un sistema de captura para investigación. No contiene información o preguntas de documentos reales, no solicita datos personales o de salud y no envía respuestas. Las elecciones sólo viven temporalmente en la memoria de la página y desaparecen al recargar, cerrar o reiniciar.
+
+Este repositorio contiene únicamente los archivos públicos de la demo. GitHub Pages publica la raíz de la rama `main`.
